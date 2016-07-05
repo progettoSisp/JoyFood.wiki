@@ -1,4 +1,4 @@
-**JoyFood WIKI**
+In questa sezioni sono presenti i seguenti dati:
 
 - Documentazione
 - Mockup
